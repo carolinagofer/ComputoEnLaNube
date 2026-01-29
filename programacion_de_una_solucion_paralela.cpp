@@ -1,5 +1,6 @@
 //Suma de arreglos en paralelo con OpenMP
 //Carolina Gómez Fernández
+//A01305369
 
 //#include "pch.h"  // Se comenta pch.h porque no es necesario si el proyecto no usa precompiled headers
 #include <iostream> // Biblioteca estándar para entrada y salida
@@ -68,4 +69,5 @@ int main(){
 
 	return 0;
 }
+
 
